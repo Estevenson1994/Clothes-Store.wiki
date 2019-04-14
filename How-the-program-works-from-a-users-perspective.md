@@ -1,4 +1,12 @@
-[Homepage](#homepage) | [Products page](#products-page) | [Adding items to basket](#adding-items-to-basket) | [Removing items from basket](#removing-items-from-basket) | [Checkout](#checkout) | [Adding vouchers](#adding-vouchers) | [Back to shopping](#back-to-shopping)
+# Explanation of how features works from the users perspective
+
+- [Homepage](#homepage) 
+- [Products page](#products-page)
+- [Adding items to basket](#adding-items-to-basket)
+- [Removing items from basket](#removing-items-from-basket)
+- [Checkout](#checkout)
+- [Adding vouchers](#adding-vouchers)
+- [Back to shopping](#back-to-shopping)
 
 ## Homepage
 
